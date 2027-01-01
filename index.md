@@ -16,7 +16,7 @@
 - 身份：心理咨询师；贵州省心理咨询协会会员；贵州省诗人协会会员；摄影家协会会员
 - 关注：叙事医学、医学人文、健康传播、健康促进、心理健康
 - GitHub：https://github.com/kaiji-luo
-- 主页：https://luokaiji.com/
+- 主页：https://kaiji-luo.github.io/
 
 ## 经历
 

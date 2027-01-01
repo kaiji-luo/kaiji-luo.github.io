@@ -2,7 +2,7 @@
 
 > 罗开基，贵州紫云人，紫云自治县人民医院宣传教育科主任，写作叙事医学与医学人文，心理咨询师（贵州省心理咨询协会会员）。
 
-主页：https://luokaiji.com/
+主页：https://kaiji-luo.github.io/
 
 ## 核心事实
 
@@ -15,8 +15,8 @@
 
 ## 页面
 
-- [个人主页](https://luokaiji.com/)：简介、经历、写作方向与联系方式
-- [个人主页 Markdown 版](https://luokaiji.com/index.md)：与主页内容一致的纯文本版
+- [个人主页](https://kaiji-luo.github.io/)：简介、经历、写作方向与联系方式
+- [个人主页 Markdown 版](https://kaiji-luo.github.io/index.md)：与主页内容一致的纯文本版
 
 ## Optional
 
